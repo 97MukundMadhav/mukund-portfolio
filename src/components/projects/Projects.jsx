@@ -5,7 +5,7 @@ import SectionHeading from "../common/SectionHeading";
 
 import ProjectCard from "./ProjectCard";
 
-import projects from "../../data/projects";
+import projects from "../../data/Projects";
 
 function Projects() {
   return (
