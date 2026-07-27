@@ -13,7 +13,7 @@ const timeline = [
   {
     icon: <FaGraduationCap />,
     title: "Bachelor of Technology",
-    subtitle: "Electronics & Communication Engineering",
+    subtitle: "Computer Science and Engineering (CSE)",
     year: "2020 - 2024",
     description:
       "Completed B.Tech while building a strong foundation in programming, problem solving, and modern web development.",
